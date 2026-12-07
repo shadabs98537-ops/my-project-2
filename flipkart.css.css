@@ -1,0 +1,571 @@
+* {
+    margin: 0;
+    padding: 0px;
+
+}
+
+.aa {
+    color: blue;
+    font-size: 20px;
+}
+
+.zz {
+    font-size: 20px;
+    color: rgba(214, 115, 23, 0.863);
+}
+
+.mohammad {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+    font-size: 20px;
+}
+
+.suhail {
+    background-color: yellow;
+    border: none;
+
+    padding: 10px;
+    border-radius: 10px;
+    size: 20px
+}
+
+.index {
+    background-color: rgba(167, 177, 176, 0.902);
+    border: none;
+    size: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    margin-left: 20px;
+
+}
+
+
+
+.rrrrr {
+    display: flex;
+    gap: 5px;
+    font-size: 17px;
+}
+
+.india {
+    display: flex;
+    justify-content: space-between;
+    font-size: 20px;
+}
+
+.shadab {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    list-style: none;
+    font-size: 17px;
+
+}
+
+.raza {
+    color: blue;
+}
+
+
+.khan {
+    border: none;
+    font-size: 16px;
+    padding: 6px 14px;
+}
+
+.bag {
+    display: flex;
+    size: 10px
+}
+
+input {
+
+    width: 800px;
+    padding: 8px;
+
+    border: 2px solid blue;
+}
+
+hr {
+    margin-top: 20px;
+}
+
+
+
+.shop {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    gap: 20px;
+}
+
+.rtr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+}
+
+.rtr i {
+    font-size: 40px;
+    color: #2874f0;
+    margin-bottom: 8px;
+}
+
+
+.rtr span {
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+}
+
+.Flat {
+    margin-top: 20px;
+    width: 100%;
+    max-width: 100%;
+}
+
+.Flat img {
+    display: block;
+    width: 100%;
+    height: 350px;
+}
+
+.categories {
+
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(14, 1fr);
+    align-items: center;
+    justify-items: center;
+
+}
+
+.category {
+    width: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    cursor: pointer;
+    text-align: center;
+}
+
+.category i {
+    font-size: 40px;
+    color: #2874f0;
+    margin-top: 8px;
+}
+
+.category span {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.category:hover {
+    transform: translateY(-5px);
+    transition: .3s;
+}
+
+.ooo {
+    display: flex;
+    gap: 20px;
+    margin-top: 20px;
+
+}
+
+.Goat {
+    width: 100%;
+}
+
+.NOTHING {
+    width: 100%;
+}
+
+.boat {
+    margin-top: 10px;
+    width: 100%;
+    height: 340px;
+}
+
+.bottle {
+    padding: 0;
+    height: 281px;
+    width: 100%;
+    margin-bottom: 0;
+    object-fit: cover;
+}
+
+.hedphone {
+    margin-top: 0;
+    height: 281px;
+    width: 100%;
+    object-fit: cover;
+}
+
+.combo {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    width: 100%;
+    margin-right: 0;
+}
+
+
+.kk {
+    margin-top: 20px;
+    background-color: aquamarine;
+    padding-bottom: 50px;
+    box-sizing: border-box;
+}
+
+.heading {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.bbt {
+    padding: 10px 40px;
+}
+
+.ggg {
+    margin-top: 30px;
+    font-size: 30px;
+
+}
+
+.next-btn {
+    width: 40px;
+}
+
+.footer-title {
+    font-size: larger;
+}
+
+.footer-container {
+    display: flex;
+
+    color: gray;
+}
+
+.footer-column {
+    display: grid;
+}
+
+.school {
+    padding: 30px;
+    display: flex;
+    background-color: black;
+    justify-content: space-between;
+    border-top: 1px solid #d2d2d2;
+
+}
+
+.container01 {
+    background-color: black;
+    margin-top: 10px;
+}
+
+a {
+    color: #fff;
+    list-style: none;
+    text-decoration: none !important;
+}
+
+.aaa {
+    padding: 40px;
+    color: #fff;
+
+
+}
+
+h3 {
+    font-size: 20px !important;
+}
+
+.footer-column {
+    border-left: 10px !important;
+}
+
+.dd {
+    border-right: 1px solid #fff;
+    margin-right: 15px;
+}
+
+ /* COMMON RESPONSIVE SETTINGS */
+
+* {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+
+    .mohammad {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .india {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .shadab {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .shop {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .categories {
+        grid-template-columns: repeat(7, minmax(0, 1fr));
+        gap: 15px 5px;
+    }
+
+    .category {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .ooo {
+        display: flex;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .Goat,
+    .NOTHING {
+        width: 50%;
+        min-width: 0;
+    }
+
+    .boat {
+        width: 100%;
+        height: auto;
+    }
+
+    .combo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+    }
+
+    .bottle,
+    .hedphone {
+        width: 100%;
+        height: 230px;
+    }
+
+    .footer-container {
+        flex-wrap: wrap;
+    }
+
+    .school {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .mohammad {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        width: 100%;
+    }
+
+    .rrrrr {
+        flex-wrap: wrap;
+    }
+
+    .india {
+        flex-direction: column;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .shadab {
+        flex-wrap: wrap;
+        gap: 12px;
+        width: 100%;
+    }
+
+    .bag {
+        width: 100%;
+    }
+
+    input {
+        width: 100%;
+    }
+
+    .shop {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .rtr {
+        width: 25%;
+        min-width: 0;
+    }
+
+    .rtr i {
+        font-size: 30px;
+    }
+
+    .rtr span {
+        font-size: 12px;
+    }
+
+    .Flat {
+        width: 100%;
+    }
+
+    .Flat img {
+        width: 100%;
+        height: auto;
+    }
+
+    .categories {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px 5px;
+        width: 100%;
+    }
+
+    .category {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .category i {
+        font-size: 30px;
+    }
+
+    .category span {
+        font-size: 12px;
+    }
+
+    .ooo {
+        flex-direction: column;
+        width: 100%;
+        gap: 15px;
+    }
+
+    .Goat,
+    .NOTHING {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .boat {
+        width: 100%;
+        height: auto;
+    }
+
+    .kk {
+        width: 100%;
+        padding-bottom: 50px;
+    }
+
+    .heading {
+        width: 100%;
+        gap: 10px;
+    }
+
+    .ggg {
+        font-size: 22px;
+    }
+
+    .bbt {
+        padding: 8px 15px;
+    }
+
+    .combo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        width: 100%;
+        gap: 8px;
+    }
+
+    .bottle,
+    .hedphone {
+        width: 100%;
+        height: 180px;
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+        width: 100%;
+    }
+
+    .footer-column {
+        min-width: 0;
+    }
+
+    .school {
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .aaa {
+        padding: 15px;
+    }
+
+    .dd {
+        margin-right: 0;
+    }
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .categories {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .rtr {
+        width: 40%;
+    }
+
+    .combo {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .bottle,
+    .hedphone {
+        height: 150px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+}
